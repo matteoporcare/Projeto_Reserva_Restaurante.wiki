@@ -55,7 +55,8 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 ---
 
 # Modelo de Negócio Proposto  
-<img width="766" alt="image" src="https://github.com/user-attachments/assets/3e50a4fa-e854-481a-94d3-7a860fc4ab0a" />
+<img width="911" alt="modeloNegocioProposto" src="https://github.com/user-attachments/assets/e8a924d7-ca77-403c-b4d1-d5541b224ac1" />
+
 
 ## Diagrama de Classes de Domínio  
 

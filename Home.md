@@ -284,6 +284,7 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 
 
 
+
 ## Requisitos Funcionais
 
 | ID RF | Descrição                    |
@@ -306,6 +307,7 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 | 16    | Pode haver integração com outros sistemas do restaurante, como o de vendas | 
 | 17    | Painel com resumo do dia: reservas, mesas ocupadas e lembretes |
 | 18    | O restaurante pode configurar regras, como horário de funcionamento e política de cancelamento |
+
 
 
 ## Requisitos Não Funcionais

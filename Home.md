@@ -284,5 +284,51 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 
 
 
+## Requisitos Funcionais
+
+| ID RF | Descrição                    |
+|-------|------------------------------|
+| 1     | O cliente pode criar uma conta com e‑mail e senha, e fazer login e logout |
+| 2     | O restaurante deve ter perfil próprio, com permissões para gerenciar mesas e configurações do estabelecimento |
+| 3     | O cliente pode ver quais mesas estão livres em tempo real, escolhendo data, horário e número de pessoas |
+| 4     | O sistema deve impedir reservas em horários ou mesas já ocupadas |
+| 5     | O cliente pode fazer uma reserva informando data, horário, pessoas e preferências de mesa |
+| 6     | O cliente pode mudar ou cancelar a reserva quando quiser, e o sistema atualiza a disponibilidade |
+| 7     | O restaurante pode aceitar, recusar ou mudar reservas e avisar o cliente automaticamente |
+| 8     | OO restaurante pode ver um mapa ou lista com o estado de cada mesa |
+| 9     | O restaurante pode cadastrar, editar ou remover mesas, com detalhes como tamanho e localização |
+|10     | O cliente recebe mensagens automáticas confirmando a reserva, com lembretes e avisos |
+| 11    | O sistema guarda o histórico de reservas feitas, canceladas ou não comparecidas |
+| 12    | O sistema registra preferências dos clientes e opiniões após a visita |
+| 13    | O restaurante pode ver relatórios com horários mais cheios e taxas de faltas ou cancelamentos |
+| 14    | Os relatórios podem ser baixados em PDF ou CSV |
+| 15    | O sistema pode se conectar com calendários digitais |
+| 16    | Pode haver integração com outros sistemas do restaurante, como o de vendas | 
+| 17    | Painel com resumo do dia: reservas, mesas ocupadas e lembretes |
+| 18    | O restaurante pode configurar regras, como horário de funcionamento e política de cancelamento |
 
 
+## Requisitos Não Funcionais
+
+| ID RF | Descrição                                                                       | Classificação                |
+|-------|------------------------------|--------------------------------------------------|
+| 1     | O sistema deve responder às ações em até 2 segundos | Desempenho |                              
+| 2     | O sistema deve funcionar bem com pelo menos 500 contas acessando ao mesmo tempo | Escalabilidade |
+| 3     | A arquitetura do sistema deve permitir expansão conforme a demanda de uso aumentar | Escalabilidade |
+| 4     | O sistema deve permanecer disponível no mínimo 99,9% do tempo | Disponibilidade |
+| 5     | O sistema deve tentar novamente operações falhas e adotar medidas alternativas quando necessário | Confiabilidade|
+| 6     | As reservas devem ser processadas de forma segura e consistente, sem erros nos dados | Confiabilidade |
+| 7     | A comunicação entre o sistema e os usuários deve ser protegida com protocolos seguros | Segurança |
+| 8     | Armazenamento criptografado de dados sensíveis | Segurança |
+| 9     | O sistema deve seguir leis de proteção de dados | Segurança |
+| 10     | Controle de acesso baseado em papéis para isolar permissões de cliente e administrador | Segurança |
+| 11     | A interface deve se ajustar corretamente a celulares, tablets e computadores | Usabilidade |
+| 12     | O sistema deve ser acessível para pessoas com deficiência | Usabilidade | 
+| 13     | As telas devem ser fáceis de usar, com validações em tempo real e mensagens de erro claras | Usabilidade |
+| 14     | O sistema deve ser dividido em partes para facilitar manutenção e testes | Manutenibilidade |
+| 15     | Deve ter documentação técnica e guias de uso para os administradores | Manutenibilidade | 
+| 16     | Deve registrar problemas e monitorar o funcionamento | Manutenibilidade | 
+| 17     | Suporte a diversos idiomas | Portabilidade |
+| 18     | Deve poder ser instalado em diferentes servidores ou na nuvem | Portabilidade |
+| 19     | Todas as ações importantes devem ser registradas para auditoria | Confiabilidade |
+| 20     | O sistema deve fazer cópias de segurança todos os dias e estar preparado para falhas | Confiabilidade |

@@ -167,6 +167,111 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 | Pós-condição         | Avaliação armazenada                          |
 
 
+| Caso de Uso          | Cadastrar Unidade               |
+|----------------------|---------------------------------|
+| Ator                 | Restaurante                     |
+| Pré-condição         | Estar logado                    |
+| Fluxo básico         | 1. Restaurante acessa opção "Cadastrar Unidade" |
+|                      | 2. Informa nome, localização e horários        |
+|                      | 3. O sistema salva os dados                    |
+| Pós-condição         | Unidade cadastrada                              |
+
+
+| Caso de Uso          | Gerenciar Unidade               |
+|----------------------|---------------------------------|
+| Ator                 | Restaurante                     |
+| Pré-condição         | Estar logado e ter unidade cadastrada |
+| Fluxo básico         | 1. Restaurante acessa unidade cadastrada        |
+|                      | 2. Pode editar ou desativar unidade             |
+| Pós-condição         | Dados da unidade atualizados                   |
+
+
+| Caso de Uso          | Cadastrar Mapa das Mesas        |
+|----------------------|---------------------------------|
+| Ator                 | Restaurante                     |
+| Pré-condição         | Estar logado e ter unidade cadastrada |
+| Fluxo básico         | 1. Restaurante acessa unidade                 |
+|                      | 2. Adiciona mesas com localização e capacidade |
+|                      | 3. O sistema salva o mapa                     |
+| Pós-condição         | Mapa de mesas cadastrado                        |
+
+
+| Caso de Uso          | Gerenciar Mesas                 |
+|----------------------|---------------------------------|
+| Ator                 | Restaurante                     |
+| Pré-condição         | Estar logado                    |
+| Fluxo básico         | 1. Acessa o mapa de mesas                      |
+|                      | 2. Edita ou remove mesas                      |
+|                      | 3. O sistema atualiza as informações          |
+| Pós-condição         | Mesas atualizadas                              |
+
+
+| Caso de Uso          | Cadastrar Cardápio              |
+|----------------------|---------------------------------|
+| Ator                 | Restaurante                     |
+| Pré-condição         | Estar logado                    |
+| Fluxo básico         | 1. Acessa opção de cadastrar cardápio         |
+|                      | 2. Informa pratos, descrição e preço          |
+|                      | 3. O sistema salva os dados                   |
+| Pós-condição         | Cardápio registrado                            |
+
+
+| Caso de Uso          | Gerenciar Reservas              |
+|----------------------|---------------------------------|
+| Ator                 | Restaurante                     |
+| Pré-condição         | Estar logado                    |
+| Fluxo básico         | 1. Acessa painel de reservas                    |
+|                      | 2. Visualiza, confirma ou cancela reservas     |
+| Pós-condição         | Reservas atualizadas                            |
+
+
+| Caso de Uso          | Visualizar Reservas             |
+|----------------------|---------------------------------|
+| Ator                 | Restaurante                     |
+| Pré-condição         | Estar logado                    |
+| Fluxo básico         | 1. Acessa menu de reservas                      |
+|                      | 2. Filtra por data ou status                   |
+|                      | 3. O sistema exibe os resultados               |
+| Pós-condição         | Nenhuma                                        |
+
+
+| Caso de Uso          | Gerar Relatórios                |
+|----------------------|---------------------------------|
+| Ator                 | Restaurante                     |
+| Pré-condição         | Estar logado                    |
+| Fluxo básico         | 1. Acessa seção de relatórios                  |
+|                      | 2. Seleciona período de interesse             |
+|                      | 3. O sistema exibe informações agregadas      |
+| Pós-condição         | Relatório gerado                               |
+
+
+| Caso de Uso          | Gerenciar Clientes              |
+|----------------------|---------------------------------|
+| Ator                 | ADM                             |
+| Pré-condição         | Estar logado                    |
+| Fluxo básico         | 1. ADM acessa gestão de clientes              |
+|                      | 2. Visualiza, edita ou remove contas          |
+| Pós-condição         | Clientes atualizados                            |
+
+
+| Caso de Uso          | Gerenciar Restaurantes          |
+|----------------------|---------------------------------|
+| Ator                 | ADM                             |
+| Pré-condição         | Estar logado                    |
+| Fluxo básico         | 1. ADM acessa gestão de restaurantes         |
+|                      | 2. Visualiza, edita ou remove contas         |
+| Pós-condição         | Restaurantes atualizados                        |
+
+
+| Caso de Uso          | Gerenciar Avaliações            |
+|----------------------|---------------------------------|
+| Ator                 | ADM                             |
+| Pré-condição         | Estar logado                    |
+| Fluxo básico         | 1. ADM acessa painel de avaliações           |
+|                      | 2. Visualiza ou remove avaliações inadequadas |
+| Pós-condição         | Avaliações moderadas                            |
+
+
 
 
 

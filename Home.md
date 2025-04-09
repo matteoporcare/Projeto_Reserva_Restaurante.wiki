@@ -77,3 +77,96 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 ## Diagrama de Caso de Uso
 
 ![image](https://uml.planttext.com/plantuml/png/TLN1QkCm4BqR_0-YbsqF_O6bX1ObCGlrnIM-3xQQ2XGvI78fBVsOFUq7BFi5-R6LHbQiM54EmJFlpTDetZXvr0QK6G-YB0HxDSGCHF7zco4zLwmpV91bKHRGcK4HAZYJXeMmORPsL12bdjQrexjAa7l1oCqBruOTWFJCyPbwnyUQQT0tvCkHYVtSKiL1aMwG1ku8Q4Bf16pXaoaYXZsN26oVGysFkHzaJlAA7AmuSfjwWZOVdHYv8ifJ4Dmq4zYoCw0HQGD21wb7OLnZeFhJxoCVV7CsJsqcgFVSSOvClNBXjMt6DZVXJ-yWtEtKF2zaJVdvFXS3zHr03zeeMpnAtaFl2-bkWYkccEpu0gvsIVK1ZdRk5dEpyRUaTPsep6XL9ngB6L18oY-cM9tdo_LeB_gv9BJDUbP0K80v_LLyy7ZZui65yuHmlnQdTduBfbFfjQx2L4DdJ2SiG3DEVqx_0ilPKnRVxl1erQO7Sd-_mYMDOxTlSUnMB8xRHJplqKLLM9uu6UtAOa-Ym8lkqbnr9OV-9yGhENGw8JPf3WrT9cCNKsL_7tJLVdbb6ZsZK-V8E-9hVadxIlTCkryJ_7MmyfwsVIO_oSC3zuJLgYmsJGPeSq1m9YVeBSgWuNs_ZbhnNGQgSe3rAbUI0wnhkPByDDOPP3OnUwcAPezZkIeqDAluo6IF_ql_0G00)
+
+## Especificação do Cenário de Caso de uso
+
+| Caso de Uso          | Criar Conta                     |
+|----------------------|---------------------------------|
+| Ator                 | Cliente e Restaurante           |
+| Pré-condição         | Nenhuma                         |
+| Fluxo básico         | 1. Ator acessa a opção "Criar Conta"               |
+|                      | 2. Informa os dados obrigatórios                   |
+|                      | 3. O sistema valida os dados e cria a conta       |
+|                      | 4. O sistema confirma com uma mensagem de sucesso |
+| Fluxo alternativo 1  | Dados inválidos - o sistema exibe mensagem de erro|
+| Pós-condição         | Conta criada e usuário pode fazer login           |
+
+
+| Caso de Uso          | Fazer Login                     |
+|----------------------|---------------------------------|
+| Ator                 | Cliente, Restaurante, ADM       |
+| Pré-condição         | Conta previamente criada        |
+| Fluxo básico         | 1. Ator informa e-mail e senha                   |
+|                      | 2. O sistema valida as credenciais              |
+|                      | 3. O sistema concede acesso ao usuário          |
+| Fluxo alternativo 1  | Credenciais inválidas - sistema exibe erro      |
+| Pós-condição         | Usuário autenticado na plataforma               |
+
+
+| Caso de Uso          | Reservar Mesa                   |
+|----------------------|---------------------------------|
+| Ator                 | Cliente                         |
+| Pré-condição         | Estar logado                    |
+| Fluxo básico         | 1. Cliente escolhe restaurante e data/horário   |
+|                      | 2. Visualiza mesas disponíveis                  |
+|                      | 3. Seleciona uma mesa                         |
+|                      | 4. O sistema reserva a mesa e confirma         |
+| Fluxo alternativo 1  | Não há mesas disponíveis - sistema exibe mensagem|
+| Pós-condição         | Reserva realizada                               |
+
+
+| Caso de Uso          | Excluir Reserva                 |
+|----------------------|---------------------------------|
+| Ator                 | Cliente                         |
+| Pré-condição         | Estar logado e ter reserva ativa|
+| Fluxo básico         | 1. Cliente acessa suas reservas                  |
+|                      | 2. Seleciona uma reserva                         |
+|                      | 3. Confirma a exclusão                          |
+|                      | 4. O sistema remove a reserva                   |
+| Fluxo alternativo 1  | Reserva já não existe - sistema exibe erro     |
+| Pós-condição         | Reserva excluída                               |
+
+
+| Caso de Uso          | Ver Reservas                    |
+|----------------------|---------------------------------|
+| Ator                 | Cliente                         |
+| Pré-condição         | Estar logado                    |
+| Fluxo básico         | 1. Cliente acessa o menu de reservas            |
+|                      | 2. O sistema exibe as reservas                  |
+| Pós-condição         | Nenhuma                                       |
+
+
+| Caso de Uso          | Consultar Cardápio              |
+|----------------------|---------------------------------|
+| Ator                 | Cliente                         |
+| Pré-condição         | Estar logado                    |
+| Fluxo básico         | 1. Cliente acessa restaurante                    |
+|                      | 2. Seleciona “Ver cardápio”                     |
+|                      | 3. O sistema exibe os itens cadastrados        |
+| Pós-condição         | Nenhuma                                       |
+
+
+| Caso de Uso          | Editar Perfil                   |
+|----------------------|---------------------------------|
+| Ator                 | Cliente                         |
+| Pré-condição         | Estar logado                    |
+| Fluxo básico         | 1. Cliente acessa o perfil                       |
+|                      | 2. Modifica dados (ex: nome, senha)            |
+|                      | 3. O sistema salva as alterações               |
+| Pós-condição         | Dados atualizados                              |
+
+
+| Caso de Uso          | Avaliar Restaurante             |
+|----------------------|---------------------------------|
+| Ator                 | Cliente                         |
+| Pré-condição         | Estar logado e ter feito reserva|
+| Fluxo básico         | 1. Cliente acessa reserva finalizada           |
+|                      | 2. Seleciona opção de avaliar                  |
+|                      | 3. Envia nota e comentário                     |
+|                      | 4. O sistema registra a avaliação             |
+| Pós-condição         | Avaliação armazenada                          |
+
+
+
+
+

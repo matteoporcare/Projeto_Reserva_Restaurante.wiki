@@ -72,4 +72,8 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 | **Avaliação**         | Permite que os usuários avaliem restaurantes, atribuindo uma nota e um comentário. |
 | **InstituicaoPagamento** | Representa a entidade financeira que processa os pagamentos, aplicando taxas e autorizando transações. |
 
+---
+
+## Diagrama de Caso de Uso
+
 

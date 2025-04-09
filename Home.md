@@ -273,6 +273,15 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 
 ![image](https://uml.planttext.com/plantuml/png/VLDDIyD04Bq7yXyMl0azw474WpJs0uHIf0Kluc5Cnh1qkrjcDm4h_feUFFNeByWVSpORsfgavX2IzzwyDxEP3Aq3SiLQnP5TIRq1WhMmxaCXtqccNGeSYiyu4dmzGBhAoHGw6nbbI5mau_7jvAOX3ML8WNXJh0pmr6ZN2oxb5iNLzH6Omnf5GXAuWQyuYgENorSn6DoBURKp2ymbDmYP4NVYKLVxL1glQN5U_aSwOZyIATj37BM4IU5GEva6vHIsI4APN6flV4fwyIIJ3dHcdf3UfM9z3P3OrEznrEAx_ajG9Uj1EIIelgiVj7qv2xH8fNUg1vMfxvy2w2SuiDs4XlJJfggezXdq1OoCjeMgUsqABDS-uo65s-hJjF9whK6dg4wg_0S8sCaCNTK_emHj_oH92Kes9nMUwnG71O5so0K7GJSXSFmTTaQWBkMPZ35QNebGCZEvALmS7R6kxUpS_lXbvgNXSOYupyBM9pX4dTL_t2y0)
 
+---
+
+## Protótipo
+
+![1](https://github.com/user-attachments/assets/122d3d69-04f9-4f5a-8f7f-56d89953064a)
+![2](https://github.com/user-attachments/assets/16a1d4cf-d960-4ece-9f22-4d4ee2fc98b7)
+![3](https://github.com/user-attachments/assets/0d0840be-398e-4eae-99ef-eafca01afa72)
+![4](https://github.com/user-attachments/assets/755be05e-d547-4458-87c9-11260782f4b3)
+
 
 
 

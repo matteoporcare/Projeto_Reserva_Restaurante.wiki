@@ -42,7 +42,7 @@ O sistema de reservas de restaurante busca resolver desafios tanto para clientes
 ---
 
 # Visão Atual do Negócio  
-<img width="596" alt="Captura de tela 2025-03-19 221722" src="https://github.com/user-attachments/assets/654ccaa9-6cf4-4385-9fea-66412fc0fe39" />
+![image](https://github.com/user-attachments/assets/53db7789-33e9-4b22-854c-3345e9305623)
 
 ## Contexto de Negócio e Processos  
 
@@ -55,7 +55,7 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 ---
 
 # Modelo de Negócio Proposto  
-<img width="911" alt="modeloNegocioProposto" src="https://github.com/user-attachments/assets/e8a924d7-ca77-403c-b4d1-d5541b224ac1" />
+![image](https://github.com/user-attachments/assets/25fef952-bdbb-4241-9e27-13b52c12fca5)
 
 
 ## Diagrama de Classes de Domínio  

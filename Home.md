@@ -347,3 +347,6 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 | 18     | Deve poder ser instalado em diferentes servidores ou na nuvem | Portabilidade |
 | 19     | Todas as ações importantes devem ser registradas para auditoria | Confiabilidade |
 | 20     | O sistema deve fazer cópias de segurança todos os dias e estar preparado para falhas | Confiabilidade |
+
+## Modelos de Interação
+![image](https://uml.planttext.com/plantuml/png/TPB1JiCm38RlbVeErav5WXVO0MtgE2AXZHSmZM6MqgGuteHuUjmsj6ChfwRnvp-__sIJ54LFhIyBPVK4EyOFmHR14HpeyqIXOOGzeUTlb3qbaZC-KyAoA0jiD0hKdYaebKLdKjnmXq5XzKeUB_0LO89-xmhBI1s3IlIUP03dtsLyWFBwXkXYOlF5yIyyRVVEisTuU1nCmHgs3QM4Sc6xkYkBeMZGBx-6foz-usjiIV15oC8xakpGnRIaEGrfz25w6q6dY2lNTutICsTTkMujjV0j_X-yTIOV0ygE5FsHKjNQhTo3GyN5KwQuUdFep_DH-RlGbISV8xBIEqkB3SOneWq5Dxoq7m00)

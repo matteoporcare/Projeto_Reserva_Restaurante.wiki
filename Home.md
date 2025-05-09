@@ -60,7 +60,7 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 
 ## Diagrama de Classes de Domínio  
 
-![image](https://github.com/user-attachments/assets/ba9a6efe-9c90-47eb-82e1-cd3e7c1192d2)
+![image](https://github.com/user-attachments/assets/287cb608-cf64-48d2-a211-669f2146cdc1)
 
 | Nome da Classe         | Descrição                                                                 |
 |------------------------|-------------------------------------------------------------------------|

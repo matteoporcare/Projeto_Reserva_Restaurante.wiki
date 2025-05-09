@@ -82,14 +82,14 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 
 | Caso de Uso          | Criar Conta                     |
 |----------------------|---------------------------------|
-| Ator                 | Cliente e Restaurante           |
+| Ator                 | Cliente         |
 | Pré-condição         | Nenhuma                         |
-| Fluxo básico         | 1. Ator acessa a opção "Criar Conta"               |
+| Fluxo básico         | 1. Cliente acessa a opção "Criar Conta"            |
 |                      | 2. Informa os dados obrigatórios                   |
 |                      | 3. O sistema valida os dados e cria a conta       |
 |                      | 4. O sistema confirma com uma mensagem de sucesso |
 | Fluxo alternativo 1  | Dados inválidos - o sistema exibe mensagem de erro|
-| Pós-condição         | Conta criada e usuário pode fazer login           |
+| Pós-condição         | Conta criada, usuário pode se autenticar posteriormente          |
 
 
 
@@ -97,33 +97,33 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 | Caso de Uso          | Reservar Mesa                   |
 |----------------------|---------------------------------|
 | Ator                 | Cliente                         |
-| Pré-condição         | Estar logado                    |
+| Pré-condição         | Usuário autenticado                   |
 | Fluxo básico         | 1. Cliente escolhe restaurante e data/horário   |
 |                      | 2. Visualiza mesas disponíveis                  |
 |                      | 3. Seleciona uma mesa                         |
 |                      | 4. O sistema reserva a mesa e confirma         |
 | Fluxo alternativo 1  | Não há mesas disponíveis - sistema exibe mensagem|
-| Pós-condição         | Reserva realizada                               |
+| Pós-condição         | Reserva registrada no sistema                              |
 
 
 | Caso de Uso          | Excluir Reserva                 |
 |----------------------|---------------------------------|
 | Ator                 | Cliente                         |
-| Pré-condição         | Estar logado e ter reserva ativa|
+| Pré-condição         | Usuário autenticado e com reserva ativa|
 | Fluxo básico         | 1. Cliente acessa suas reservas                  |
 |                      | 2. Seleciona uma reserva                         |
 |                      | 3. Confirma a exclusão                          |
 |                      | 4. O sistema remove a reserva                   |
-| Fluxo alternativo 1  | Reserva já não existe - sistema exibe erro     |
-| Pós-condição         | Reserva excluída                               |
+| Fluxo alternativo 1  | Reserva inexistente: sistema exibe erro    |
+| Pós-condição         | Reserva removida                             |
 
 
 | Caso de Uso          | Ver Reservas                    |
 |----------------------|---------------------------------|
 | Ator                 | Cliente                         |
-| Pré-condição         | Estar logado                    |
+| Pré-condição         | Usuário autenticado                  |
 | Fluxo básico         | 1. Cliente acessa o menu de reservas            |
-|                      | 2. O sistema exibe as reservas                  |
+|                      | 2. O sistema exibe suas reservas                  |
 | Pós-condição         | Nenhuma                                       |
 
 
@@ -131,32 +131,12 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 | Caso de Uso          | Avaliar Restaurante             |
 |----------------------|---------------------------------|
 | Ator                 | Cliente                         |
-| Pré-condição         | Estar logado e ter feito reserva|
+| Pré-condição         | Usuário autenticado e com reserva concluída|
 | Fluxo básico         | 1. Cliente acessa reserva finalizada           |
-|                      | 2. Seleciona opção de avaliar                  |
+|                      | 2. Seleciona a opção de avaliação                  |
 |                      | 3. Envia nota e comentário                     |
 |                      | 4. O sistema registra a avaliação             |
-| Pós-condição         | Avaliação armazenada                          |
-
-
-| Caso de Uso          | Gerenciar Reservas              |
-|----------------------|---------------------------------|
-| Ator                 | Restaurante                     |
-| Pré-condição         | Estar logado                    |
-| Fluxo básico         | 1. Acessa painel de reservas                    |
-|                      | 2. Visualiza, confirma ou cancela reservas     |
-| Pós-condição         | Reservas atualizadas                            |
-
-
-| Caso de Uso          | Visualizar Reservas             |
-|----------------------|---------------------------------|
-| Ator                 | Restaurante                     |
-| Pré-condição         | Estar logado                    |
-| Fluxo básico         | 1. Acessa menu de reservas                      |
-|                      | 2. Filtra por data ou status                   |
-|                      | 3. O sistema exibe os resultados               |
-| Pós-condição         | Nenhuma                                        |
-
+| Pós-condição         | Avaliação armazenada e disponível para visualização                          |
 
 
 

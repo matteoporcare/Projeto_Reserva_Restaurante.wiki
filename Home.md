@@ -80,65 +80,60 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 
 ## Especificação do Cenário de Caso de uso
 
-| Caso de Uso          | Criar Conta                     |
-|----------------------|---------------------------------|
-| Ator                 | Cliente         |
-| Pré-condição         | Nenhuma                         |
-| Fluxo básico         | 1. Cliente acessa a opção "Criar Conta"            |
-|                      | 2. Informa os dados obrigatórios                   |
-|                      | 3. O sistema valida os dados e cria a conta       |
-|                      | 4. O sistema confirma com uma mensagem de sucesso |
-| Fluxo alternativo 1  | Dados inválidos - o sistema exibe mensagem de erro|
-| Pós-condição         | Conta criada, usuário pode se autenticar posteriormente          |
-
-
-
-
-| Caso de Uso          | Reservar Mesa                   |
+| Caso de Uso          | Avaliar Restaurante             |
 |----------------------|---------------------------------|
 | Ator                 | Cliente                         |
-| Pré-condição         | Usuário autenticado                   |
+| Pré-condição         | Usuário autenticado e com reserva concluída |
+| Fluxo básico         | 1. Cliente acessa reserva finalizada           |
+|                      | 2. Seleciona a opção de avaliação              |
+|                      | 3. Envia nota e comentário                     |
+|                      | 4. O sistema registra a avaliação             |
+| Fluxo alternativo 1  | Reserva não encontrada ou ainda não concluída – sistema exibe erro |
+| Pós-condição         | Avaliação armazenada e disponível para visualização                |
+
+| Caso de Uso          | Realizar Reserva de Mesa        |
+|----------------------|---------------------------------|
+| Ator                 | Cliente                         |
+| Pré-condição         | Usuário autenticado             |
 | Fluxo básico         | 1. Cliente escolhe restaurante e data/horário   |
 |                      | 2. Visualiza mesas disponíveis                  |
 |                      | 3. Seleciona uma mesa                         |
 |                      | 4. O sistema reserva a mesa e confirma         |
-| Fluxo alternativo 1  | Não há mesas disponíveis - sistema exibe mensagem|
-| Pós-condição         | Reserva registrada no sistema                              |
+| Fluxo alternativo 1  | Não há mesas disponíveis – sistema exibe mensagem |
+| Pós-condição         | Reserva registrada no sistema   |
 
+| Caso de Uso          | Gerenciar Disponibilidade de Mesas |
+|----------------------|------------------------------------|
+| Ator                 | Restaurante                        |
+| Pré-condição         | Restaurante autenticado            |
+| Fluxo básico         | 1. Restaurante acessa o painel de disponibilidade de mesas |
+|                      | 2. Seleciona dia/horário a ser configurado     |
+|                      | 3. Adiciona ou remove mesas disponíveis        |
+|                      | 4. O sistema atualiza o mapa de disponibilidade|
+| Fluxo alternativo 1  | Dados inválidos ou conflito de horários – sistema exibe mensagem de erro |
+| Pós-condição         | Disponibilidade atualizada no sistema          |
 
-| Caso de Uso          | Excluir Reserva                 |
-|----------------------|---------------------------------|
-| Ator                 | Cliente                         |
-| Pré-condição         | Usuário autenticado e com reserva ativa|
-| Fluxo básico         | 1. Cliente acessa suas reservas                  |
-|                      | 2. Seleciona uma reserva                         |
-|                      | 3. Confirma a exclusão                          |
-|                      | 4. O sistema remove a reserva                   |
-| Fluxo alternativo 1  | Reserva inexistente: sistema exibe erro    |
-| Pós-condição         | Reserva removida                             |
+| Caso de Uso          | Gerenciar Unidade do Restaurante  |
+|----------------------|-----------------------------------|
+| Ator                 | Restaurante                       |
+| Pré-condição         | Restaurante autenticado           |
+| Fluxo básico         | 1. Restaurante acessa o menu de unidades            |
+|                      | 2. Edita informações da unidade (endereço, nome, status) |
+|                      | 3. Salva alterações                            |
+|                      | 4. O sistema atualiza as informações no banco de dados |
+| Fluxo alternativo 1  | Dados inválidos ou unidade inexistente – sistema exibe mensagem de erro |
+| Pós-condição         | Unidade atualizada com sucesso    |
 
-
-| Caso de Uso          | Ver Reservas                    |
-|----------------------|---------------------------------|
-| Ator                 | Cliente                         |
-| Pré-condição         | Usuário autenticado                  |
-| Fluxo básico         | 1. Cliente acessa o menu de reservas            |
-|                      | 2. O sistema exibe suas reservas                  |
-| Pós-condição         | Nenhuma                                       |
-
-
-
-| Caso de Uso          | Avaliar Restaurante             |
-|----------------------|---------------------------------|
-| Ator                 | Cliente                         |
-| Pré-condição         | Usuário autenticado e com reserva concluída|
-| Fluxo básico         | 1. Cliente acessa reserva finalizada           |
-|                      | 2. Seleciona a opção de avaliação                  |
-|                      | 3. Envia nota e comentário                     |
-|                      | 4. O sistema registra a avaliação             |
-| Pós-condição         | Avaliação armazenada e disponível para visualização                          |
-
-
+| Caso de Uso          | Gerenciar Plataforma             |
+|----------------------|----------------------------------|
+| Ator                 | Administrador (ADM)              |
+| Pré-condição         | Administrador autenticado        |
+| Fluxo básico         | 1. ADM acessa o painel de administração         |
+|                      | 2. Visualiza lista de usuários e restaurantes   |
+|                      | 3. Ativa, desativa, edita ou exclui contas      |
+|                      | 4. Visualiza relatórios de reservas e avaliações|
+| Fluxo alternativo 1  | Falha de conexão ou permissão negada – sistema exibe mensagem de erro |
+| Pós-condição         | Plataforma gerenciada com alterações persistidas|
 
 
 ![image](https://github.com/user-attachments/assets/7166dcba-30d8-4f7d-8989-db63833796c6)

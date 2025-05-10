@@ -136,7 +136,7 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 | Pós-condição         | Plataforma gerenciada com alterações persistidas|
 
 
-![image](https://github.com/user-attachments/assets/7166dcba-30d8-4f7d-8989-db63833796c6)
+![image](https://uml.planttext.com/plantuml/png/VP91QiCm44Nt1jzXeBj2Bj15IKX3A2HG35sLBYRI90oHHqQIlUXrkkYgf_35AjcqjciJhupc__zcD5hxW2xKfSapVsMfq6499rJNYxErwAqrri7TkVloBCy0tkxVORLwX5rqQhirJ1887k1WBoomUJecqRIOv0MXuGyKRGlov1gCbcTXnUZ0zIV9E9SjiNvhoeeoTVkjiUzjZjqqCI_5HLV_t-42rWwZ9fa6oHAghxPVxQS5aeQnPyrleXXIaqsHzv6bsLTM-CI6DMeQcXpBKyYU78dg-ZYIHpyUw8RsLRhSIDnfZgk4Mlv02xB5TXDgEalSudIZm_4__el1W6VhIXmDNI4BnHUrh9jW4djDehiN-0C0)
 ---
 
 ## Protótipo

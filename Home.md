@@ -60,7 +60,7 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 
 ## Diagrama de Classes de Domínio  
 
-![image](https://github.com/user-attachments/assets/9e2c1115-ebfa-4355-b754-251e5957bc3c)
+![image](https://uml.planttext.com/plantuml/png/ZLHDQ-Cm4Bq7yX-4ZmikswifeQPnsKBhX3IxzuazQGMsnkYZBBliVr_9iYFBEBGNOxrvysQUPknxfK5gqpRhrNg5mhJiLOCswe0AvGUml-iLOm-xyl7fy99lStVQ5-MsA8z57ydBX-Av3_oRAUpX3LeKchn6lZ_iVkNRdNilNe-xGpaSWbolK3MW58lAfupN6UD2-qCD6dwGX8njGUEHj-XnrPVDOWC-9D46ZGIXCNFQuy57MrHMxCK-_RaREy_OnSIykr5XiKD1BRe-91Tl7Z62rr3FG1GrIgmeHZKsU2OnuxvRmvBJen4L9p6sDsKu5zRzCrVwpddPU1W-eE5G4Ownt0D0cyYJIrasOrgKD04gwA0Qx8IXSDMHu2VU394JKHCLkDIzScKQfZN8ENIEP_UeZ0T_-fVFnZkfFsHySM3O0czYIA5uXm1Df6UhFXEtlabcxDmGwALDdUoOdwEcUcQR2wMvDjpUtZuivzC26lMrHFYYVms_uMWlKRc9NPhljSTlC_b-S_CjOMcwOSbj4dqK6Kiasd7_WHgIISPjeFVxPdbKcUuQ9pHjYMVa6bX7qfCljIu9lfrHjoEb3BVSi7S3uovDbnkky8GsOLoKcV3OOF1sdHjgHkp5UGJ3VMhakPDKeL8kzzx-BVhVz7y0)
 
 | Nome da Classe         | Descrição                                                                 |
 |------------------------|-------------------------------------------------------------------------|
@@ -213,9 +213,6 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 | 20     | O sistema deve fazer cópias de segurança todos os dias e estar preparado para falhas | Confiabilidade |
 
 ---
-## Diagrama de componentes
-
-![image](https://uml.planttext.com/plantuml/png/ZPDHQiCm44J_3Rw3Bf0hb9G6IZuAeI4769Hj4BMaiBiEzFPrwg1kKwdkdxqpMiyRuRKeMCSuz9syXtG68pgVupadIhhNZu4SarUaqq1zrtT5S_iWIX4RUYKXla2iECqK8oCfsV4B2UpxGKPmo7RqUC4Gu97lrbq_OKSxd12dXn--RH8DEeRfkD7xBamv-0sUtFQ90xZiCy8pCIK_Yz_PQuQPegOKdffeo8oyu-n916m2rqwtq7vTWrkj7kun6wOwyf9vnbzobIgMZAQMXhLMqTBMLbs6zAyEhenLx1jM2xR0j25lWMlNL9AskMjS_qHVKpf-_UcV)
 
 ## Modelos de Interação
 ![image](https://uml.planttext.com/plantuml/png/TPB1JiCm38RlbVeErav5WXVO0MtgE2AXZHSmZM6MqgGuteHuUjmsj6ChfwRnvp-__sIJ54LFhIyBPVK4EyOFmHR14HpeyqIXOOGzeUTlb3qbaZC-KyAoA0jiD0hKdYaebKLdKjnmXq5XzKeUB_0LO89-xmhBI1s3IlIUP03dtsLyWFBwXkXYOlF5yIyyRVVEisTuU1nCmHgs3QM4Sc6xkYkBeMZGBx-6foz-usjiIV15oC8xakpGnRIaEGrfz25w6q6dY2lNTutICsTTkMujjV0j_X-yTIOV0ygE5FsHKjNQhTo3GyN5KwQuUdFep_DH-RlGbISV8xBIEqkB3SOneWq5Dxoq7m00)
@@ -226,7 +223,14 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 
 ![image](https://uml.planttext.com/plantuml/png/VL9BJWCn3DsFD7VmSf3e1MQ1oa-m0Q6M2vYCWKYPP72I2d4ahi75SDBfT59Qf2mI-_czPpjB7v13x4rTeGgEOKKIYOmsK5tLrI1PhVGWRtWcWm_aqPVX5BfsDh0pXlXlheoiQ71UYv9sssHT1HqCmOt6DyOUeIDOqqVy-RPA8opWZfZIbGNY1sVrYpQwGu796VtKrSmtB2xsNbkuLEGzyewc9nkoj6_Ewch2fQ8PHmktdoB4Kpw1_rK94Ot-GZumsTZO4sV1StXtZDBueMuvmHRMpiYuP34xKeNk14zPkYDhuIfwXPpkJuuVS-cCOImyfftUjrQb27PvFQSafexljsx6nZTacjBVThJ5sgL7D1jfq0HYL8vyC_ew0C9YhpTXSwq_xcss4acyQkxBCSh-GlHvcKkoNVxvlm00)
 
-Especificação de Táticas e Padrões de Projeto e Arquitetura
+## Diagrama de Classes de Projeto
+![image](https://uml.planttext.com/plantuml/png/ZLRTQzim47ylz7yGUVAsfAolfeI69cM1DWbfjlUBVMa5jcGaEPID_U_JXsLBZihw4gpx_DtlJgVSImL2jNLrVNLzXQojoOi2rSezIXHd87-khmXvs6uUr_ldnN9XJhlLPhdQ75PMizWyh9wiukyemWvUeKQck8knsEstlnRBhVbUlHos-qrt6CBP24K5Kf8e_OpGCYUKANSeGS4FBY0dIr1ue3KwkRHfyxW0fnAebQq0fZ0tiVt1QMkKEjYp_dNdnYFFIL-4WKR8Dr9mTgAY1f5zoScPqx8J0okmkfHMHQkb1wwWCgfJnK4v7MKdhkC4O3BX8AzTiLEBgplqOMEEl6kI9yPhD6m8obwTf6MqX78aH5QYm8B7KeKLdZWRsRvfsWNbZoqhA6UUfD32ODOzUA9ItHb6vquCPwWe51ozRk44mEUUMIYf3IgCMpRq969KOCtFE9YCwR61AeK2t1IC3QUafBBXZ1vfrN5nvBoA_FbH-ozwmAPl5v23DfWKQVxR6WKF10KqK7HPXsbEuOaIz7a_wBA2C0StJJ5D6hLUjaxuqttyxruuAh2aEjP37pEx39-WNcmqfgm75bdWkovLw5HjpGsp7cDGRuVmapEDDT0g5abaRp28EcYMnV2wXRL8QpiD2Uad9bs8dYuTy3U8lZqP-A_UDHKkbJQTeX0KHBV7_7B8_MfCWnbPXq3ItW7leuKzObxNnaMmmSRxDjYKRWyeNevca3Afg6gfPcWthDXrGkgRrWXUe9GWUatMB-VXwhiROwTBAYxq2hcmcaRuKzMdO7no11Mymq4tMPhUznIDdW1jauqm1A-1cPmoB3FcBoxINg6rUp_yXehkaNyz9zzlRhvEo6ms9vFRIVHWv6GYqCvC2PF0utOmjujDs_6YRJwo6QZIXYVKsu8qN3ZZFbVluE3uk0sNigNQTbXmdSNTR9O6NE0HjOFV4AF07k1GsyUsGyx8EZa5Gy7MDQhPJwZslTSlgVqZzGy0)
+
+## Diagrama de componentes
+
+![image](https://uml.planttext.com/plantuml/png/ZPDHQiCm44J_3Rw3Bf0hb9G6IZuAeI4769Hj4BMaiBiEzFPrwg1kKwdkdxqpMiyRuRKeMCSuz9syXtG68pgVupadIhhNZu4SarUaqq1zrtT5S_iWIX4RUYKXla2iECqK8oCfsV4B2UpxGKPmo7RqUC4Gu97lrbq_OKSxd12dXn--RH8DEeRfkD7xBamv-0sUtFQ90xZiCy8pCIK_Yz_PQuQPegOKdffeo8oyu-n916m2rqwtq7vTWrkj7kun6wOwyf9vnbzobIgMZAQMXhLMqTBMLbs6zAyEhenLx1jM2xR0j25lWMlNL9AskMjS_qHVKpf-_UcV)
+
+## Especificação de Táticas e Padrões de Projeto e Arquitetura
 
 Padrões Arquiteturais
 Arquitetura em Camadas (Layered Architecture)

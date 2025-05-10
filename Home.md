@@ -217,6 +217,11 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 | 19     | Todas as ações importantes devem ser registradas para auditoria | Confiabilidade |
 | 20     | O sistema deve fazer cópias de segurança todos os dias e estar preparado para falhas | Confiabilidade |
 
+---
+## Diagrama de componentes
+
+![image](https://uml.planttext.com/plantuml/png/ZPDHQiCm44J_3Rw3Bf0hb9G6IZuAeI4769Hj4BMaiBiEzFPrwg1kKwdkdxqpMiyRuRKeMCSuz9syXtG68pgVupadIhhNZu4SarUaqq1zrtT5S_iWIX4RUYKXla2iECqK8oCfsV4B2UpxGKPmo7RqUC4Gu97lrbq_OKSxd12dXn--RH8DEeRfkD7xBamv-0sUtFQ90xZiCy8pCIK_Yz_PQuQPegOKdffeo8oyu-n916m2rqwtq7vTWrkj7kun6wOwyf9vnbzobIgMZAQMXhLMqTBMLbs6zAyEhenLx1jM2xR0j25lWMlNL9AskMjS_qHVKpf-_UcV)
+
 ## Modelos de Interação
 ![image](https://uml.planttext.com/plantuml/png/TPB1JiCm38RlbVeErav5WXVO0MtgE2AXZHSmZM6MqgGuteHuUjmsj6ChfwRnvp-__sIJ54LFhIyBPVK4EyOFmHR14HpeyqIXOOGzeUTlb3qbaZC-KyAoA0jiD0hKdYaebKLdKjnmXq5XzKeUB_0LO89-xmhBI1s3IlIUP03dtsLyWFBwXkXYOlF5yIyyRVVEisTuU1nCmHgs3QM4Sc6xkYkBeMZGBx-6foz-usjiIV15oC8xakpGnRIaEGrfz25w6q6dY2lNTutICsTTkMujjV0j_X-yTIOV0ygE5FsHKjNQhTo3GyN5KwQuUdFep_DH-RlGbISV8xBIEqkB3SOneWq5Dxoq7m00)
 

@@ -135,6 +135,9 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 | Fluxo alternativo 1  | Falha de conexão ou permissão negada – sistema exibe mensagem de erro |
 | Pós-condição         | Plataforma gerenciada com alterações persistidas|
 
+---
+
+## Diagrama de Estados
 
 ![image](https://uml.planttext.com/plantuml/png/VP9DQiCm48Nt1jzXeBj2Bj15IKX3AJHG35sLBYRI90oHHqQolEXrkkYgf_35AjbfRDUcMkddlVVDI5hx6bqTIfDd_inIeSCI3gZE9sU3wAqrri7DiHjvbcS0RxVli5hTmouwjTqQ9ga9xk3PdbZWiax2gI1P2aB37oZQ5kJ9DHXjJyAAqO7hTv9nBblY_PufAyg4zbjZNzySksbYNegBhdxUuMeC3Y-r3f8bL7_QVhMV5aWQnfurlurYI4qsHTv7bcPVMU436zQeHtSpbgUGHt8aggjZJnxzkA5_jA_IvKRYJdDyJWXo1It85ijDg6alcuVzzLNZFC-6xJ_y5uCr7gqhSTHqXImKVzMoRe99x3M9xdxX3m00)
 ---
@@ -146,42 +149,32 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 ![3](https://github.com/user-attachments/assets/0d0840be-398e-4eae-99ef-eafca01afa72)
 ![4](https://github.com/user-attachments/assets/755be05e-d547-4458-87c9-11260782f4b3)
 
-
-
-
-
-
-
-
-
+---
 
 ## Requisitos Funcionais
 
-| ID RF | Descrição                    |
-|-------|------------------------------|
-| 1     | O cliente pode criar uma conta com e‑mail e senha, e fazer login e logout |
-| 2     | O restaurante deve ter perfil próprio, com permissões para gerenciar mesas e configurações do estabelecimento |
-| 3     | O cliente pode ver quais mesas estão livres em tempo real, escolhendo data, horário e número de pessoas |
-| 4     | O sistema deve impedir reservas em horários ou mesas já ocupadas |
-| 5     | O cliente pode fazer uma reserva informando data, horário, pessoas e preferências de mesa |
-| 6     | O cliente pode mudar ou cancelar a reserva quando quiser, e o sistema atualiza a disponibilidade |
-| 7     | O restaurante pode aceitar, recusar ou mudar reservas e avisar o cliente automaticamente |
-| 8     | OO restaurante pode ver um mapa ou lista com o estado de cada mesa |
-| 9     | O restaurante pode cadastrar, editar ou remover mesas, com detalhes como tamanho e localização |
-|10     | O cliente recebe mensagens automáticas confirmando a reserva, com lembretes e avisos |
-| 11    | O sistema guarda o histórico de reservas feitas, canceladas ou não comparecidas |
-| 12    | O sistema registra preferências dos clientes e opiniões após a visita |
-| 13    | O restaurante pode ver relatórios com horários mais cheios e taxas de faltas ou cancelamentos |
-| 14    | Os relatórios podem ser baixados em PDF ou CSV |
-| 15    | O sistema pode se conectar com calendários digitais |
-| 16    | Pode haver integração com outros sistemas do restaurante, como o de vendas | 
-| 17    | Painel com resumo do dia: reservas, mesas ocupadas e lembretes |
-| 18    | O restaurante pode configurar regras, como horário de funcionamento e política de cancelamento |
-
-
-
-
-
+| ID RF | Descrição                                                                 |
+|-------|---------------------------------------------------------------------------|
+| RF01  | O cliente pode criar uma conta com e-mail e senha, fazer login e logout. |
+| RF02  | O sistema deve oferecer autenticação separada para cliente, restaurante e administrador. |
+| RF03  | O restaurante deve possuir perfil com permissões para gerenciar mesas, horário de funcionamento e configurações do estabelecimento. |
+| RF04  | O cliente pode visualizar mesas disponíveis em tempo real com base em data, horário e número de pessoas. |
+| RF05  | O sistema deve impedir reservas em horários ou mesas já ocupadas. |
+| RF06  | O cliente pode realizar reservas informando data, horário, número de pessoas e preferências. |
+| RF07  | O cliente pode alterar ou cancelar reservas futuras, e o sistema deve atualizar a disponibilidade. |
+| RF08  | O restaurante pode aceitar, recusar ou modificar reservas, com envio automático de notificações ao cliente. |
+| RF09  | O restaurante pode visualizar o status atual de todas as mesas (ocupadas, livres, reservadas). |
+| RF10  | O restaurante pode cadastrar, editar ou remover mesas, incluindo número, capacidade e localização. |
+| RF11  | O sistema envia notificações automáticas ao cliente para confirmar, lembrar ou alertar sobre mudanças na reserva. |
+| RF12  | O sistema mantém um histórico de reservas (realizadas, canceladas ou não comparecidas) para cada cliente. |
+| RF13  | O cliente pode avaliar o restaurante após a reserva ser concluída. |
+| RF14  | O sistema registra avaliações com nota e comentário, associadas ao cliente e restaurante. |
+| RF15  | O restaurante pode visualizar relatórios com horários de pico, taxas de cancelamento e avaliações. |
+| RF16  | Os relatórios podem ser exportados em formatos PDF e CSV. |
+| RF17  | O sistema pode ser integrado com calendários digitais para sincronização de reservas. |
+| RF18  | O sistema pode ser integrado a sistemas internos do restaurante, como vendas ou cardápio. |
+| RF19  | O restaurante possui um painel de resumo do dia: reservas pendentes, mesas ocupadas, lembretes. |
+| RF20  | O administrador pode gerenciar usuários (clientes e restaurantes), monitorar reservas e exportar dados. |
 
 
 
@@ -189,50 +182,61 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 
 ## Requisitos Não Funcionais
 
-| ID RF | Descrição                                                                       | Classificação                |
-|-------|------------------------------|--------------------------------------------------|
-| 1     | O sistema deve responder às ações em até 2 segundos | Desempenho |                              
-| 2     | O sistema deve funcionar bem com pelo menos 500 contas acessando ao mesmo tempo | Escalabilidade |
-| 3     | A arquitetura do sistema deve permitir expansão conforme a demanda de uso aumentar | Escalabilidade |
-| 4     | O sistema deve permanecer disponível no mínimo 99,9% do tempo | Disponibilidade |
-| 5     | O sistema deve tentar novamente operações falhas e adotar medidas alternativas quando necessário | Confiabilidade|
-| 6     | As reservas devem ser processadas de forma segura e consistente, sem erros nos dados | Confiabilidade |
-| 7     | A comunicação entre o sistema e os usuários deve ser protegida com protocolos seguros | Segurança |
-| 8     | Armazenamento criptografado de dados sensíveis | Segurança |
-| 9     | O sistema deve seguir leis de proteção de dados | Segurança |
-| 10     | Controle de acesso baseado em papéis para isolar permissões de cliente e administrador | Segurança |
-| 11     | A interface deve se ajustar corretamente a celulares, tablets e computadores | Usabilidade |
-| 12     | O sistema deve ser acessível para pessoas com deficiência | Usabilidade | 
-| 13     | As telas devem ser fáceis de usar, com validações em tempo real e mensagens de erro claras | Usabilidade |
-| 14     | O sistema deve ser dividido em partes para facilitar manutenção e testes | Manutenibilidade |
-| 15     | Deve ter documentação técnica e guias de uso para os administradores | Manutenibilidade | 
-| 16     | Deve registrar problemas e monitorar o funcionamento | Manutenibilidade | 
-| 17     | Suporte a diversos idiomas | Portabilidade |
-| 18     | Deve poder ser instalado em diferentes servidores ou na nuvem | Portabilidade |
-| 19     | Todas as ações importantes devem ser registradas para auditoria | Confiabilidade |
-| 20     | O sistema deve fazer cópias de segurança todos os dias e estar preparado para falhas | Confiabilidade |
+| ID RNF | Descrição                                                                                     | Classificação       |
+|--------|-----------------------------------------------------------------------------------------------|---------------------|
+| RNF01  | O sistema deve responder às ações do usuário em até 2 segundos.                               | Desempenho          |
+| RNF02  | O sistema deve suportar pelo menos 500 acessos simultâneos.                                   | Escalabilidade      |
+| RNF03  | A arquitetura do sistema deve permitir fácil escalabilidade horizontal e vertical.            | Escalabilidade      |
+| RNF04  | O sistema deve ter uma disponibilidade mínima de 99,9% do tempo.                              | Disponibilidade     |
+| RNF05  | O sistema deve adotar medidas alternativas e retentativas para operações críticas com falha. | Confiabilidade      |
+| RNF06  | As reservas devem ser processadas com consistência e integridade dos dados.                   | Confiabilidade      |
+| RNF07  | A comunicação entre usuários e o sistema deve utilizar HTTPS e criptografia TLS.              | Segurança           |
+| RNF08  | Dados sensíveis devem ser armazenados de forma criptografada.                                 | Segurança           |
+| RNF09  | O sistema deve estar em conformidade com a LGPD (Lei Geral de Proteção de Dados).             | Segurança           |
+| RNF10  | Controle de acesso baseado em papéis: cliente, restaurante, administrador.                    | Segurança           |
+| RNF11  | A interface deve ser responsiva, adaptando-se a celulares, tablets e computadores.            | Usabilidade         |
+| RNF12  | O sistema deve ser acessível para pessoas com deficiência, seguindo diretrizes WCAG.         | Usabilidade         |
+| RNF13  | As interfaces devem ter mensagens claras, com validações em tempo real para dados inválidos. | Usabilidade         |
+| RNF14  | A aplicação deve ser modular, separando camadas de domínio, interface e persistência.        | Manutenibilidade    |
+| RNF15  | O sistema deve incluir documentação técnica e guias de uso para administradores.              | Manutenibilidade    |
+| RNF16  | O sistema deve registrar logs de erros e eventos críticos para monitoramento.                 | Manutenibilidade    |
+| RNF17  | O sistema deve suportar múltiplos idiomas na interface.                                       | Portabilidade       |
+| RNF18  | O sistema pode ser implantado em servidores locais ou em nuvem.                               | Portabilidade       |
+| RNF19  | Todas as ações administrativas e sensíveis devem ser auditáveis por logs.                     | Confiabilidade      |
+| RNF20  | O sistema deve realizar backups automáticos diários com planos de recuperação de desastres.   | Confiabilidade      |
 
 ---
 
 ## Modelos de Interação
+
 ### Diagrama de Sequência: Realiza Reserva Mesa
 ![image](https://uml.planttext.com/plantuml/png/TPB1JiCm38RlbVeErav5WXVO0MtgE2AXZHSmZM6MqgGuteHuUjmsj6ChfwRnvp-__sIJ54LFhIyBPVK4EyOFmHR14HpeyqIXOOGzeUTlb3qbaZC-KyAoA0jiD0hKdYaebKLdKjnmXq5XzKeUB_0LO89-xmhBI1s3IlIUP03dtsLyWFBwXkXYOlF5yIyyRVVEisTuU1nCmHgs3QM4Sc6xkYkBeMZGBx-6foz-usjiIV15oC8xakpGnRIaEGrfz25w6q6dY2lNTutICsTTkMujjV0j_X-yTIOV0ygE5FsHKjNQhTo3GyN5KwQuUdFep_DH-RlGbISV8xBIEqkB3SOneWq5Dxoq7m00)
+
 ### Diagrama de Sequência: Gerenciar Disponibilidade De Mesas
 ![image](https://uml.planttext.com/plantuml/png/ZL9BJiCm4DrRyXsyJ2LwWInG-LIm0Q662mpE09OSEupj2d4ahi756ATfyo4Wf2picVURSJOX0iNKM2cYYHRLjO4NWWPKZQh2j_JrwRI1KjqWOJuH8qBhdNaorjJ0AFxkC42GGWhGqPFQ8Qic0XTHYfRrZJOjtzGZMkYnut8kNNaNoLkBzBCthUomzS6mZ_67fXGZGxK-7snKgIuqXW1qZD-WYnqj52if1Y2pnYAbshxpX7G2PFJVFZ61DHz0i_KKBZL8dUMPUlK477lkF9sVnIflULf-cQEg1l-Ba1GpTZV9P4CiU9c21igN1q_tdT18RvKdcrBMIx5oOUjqBa4DozwzuMaTjuUa_LRsQ8iX-t-ILs3tl0SRaK1x34KVU8azVW_kF1jgfYlaruifTEmDkff_-sy0)
+
 ### Diagrama de Sequência: Avaliar Restaurante
 ![image](https://uml.planttext.com/plantuml/png/dLD1ReD03BmZyGSVKobyW4ELAkaXbnwQVi1TJ6jfsQLcGVrF3vNw3JvMar8215IfDsDxPZpsigi2IgWB6qTeWXVOMoONA8xYgDGA6oxH1JXgJd8qTDUWPJJef_KXlVSkYBUMPALXcdwaqbUimknNEtJ4Mh0VAd2m10V65y428ICuqLlTVZd324al8tDKxmgIsmKdAUXNLQ4yaSKXkxc9e-lUZg4dIu7U-PclKN_AbKBap2l91UPym2qONoWETHchuWkBra5SewRNsROWbtqS3qg-G3DXJy78VobdH5sKZQdclKjl88KARJD63P72bn2GJ6NnDpnrH3ztMN4zUYmfg57EsU23RqPddPZTmdYOLTgbqsj7pbAWtEl9_A4ljP_jXz-eGgYhC-EEN7R-ARy1)
+
 ### Diagrama de Sequência: Gerenciar Unidade do Restaurante
 ![image](https://uml.planttext.com/plantuml/png/bLD1JiCm4Bn7oX_sMAJa0nnG4GNKAuK7BCu6LdAyOUrKY2Vn3Jx6fXIQG8hIcptspipEsikOK5FN-3nBd3p1Yl59iK6e23Rqqdsy1yS89ToIKhzKU0XSeHrN0dTazPrYI9Hdw9Be66gDd1stjZj-i3P4QtGqf_HAGbBndlJtbLOYcm6M4KsU3RPGNaogmJaO42FgFNdywNJVwE8ipoQhZ6rCGg_yo7eZsdGUpSbrnGwbhvzherKoxMVI5LOIlmq4QQW02fKvSr90zuKNaCXJBO7cEJnartiDMslnP9bH8mF2dTBK2FfiKuUUtr3NeRPiq0d5MMAdIqNqMzG1jXYiTuoJXUK_GUa1tnZxtt6EhHqPh9DGi_Mkb_imzWzZQGdiljyd)
+
 ### Diagrama de Sequência: Gerenciar Plataforma
 ![image](https://uml.planttext.com/plantuml/png/dPDHIiGm48RV0xb37hVWNi07sM91V11armkCwLG6qgHEqaKyajVmOawxAstMhgo-XSa_t__pXsnY0avzwxHAb1oQYk25eGLJezdXQ__vuIs1MPixP1oER1uT96W2jw2LLc1JO5FMBNcAYQ4Eh5KdKBBKWK_ctYVa1YoMrKD-Cu5kWqySdCEJtIrs8P8OKDYYHErPfZZOPePcVPFPc6iZXnY1dz3194sqXrMXLQQLtQKWmeZ1IH0fg1AJk1C4jkE-LeiRGbeEB2n7GzEpMHn0P-Jhyvb6pXppMvgJJl2DdYdFy0DNN5Hkwi7H-x6O5K_xbvUBVazG7a4sI9PwW5sPdFQFgh_JpQO7Tl77faJIa4WjXCEhRz3Nur_v0W00)
 
+---
+
 ## Diagrama de Classes de Projeto
+
 ![image](https://uml.planttext.com/plantuml/png/ZLRTQzim47ylz7yGUVAsfAolfeI69cM1DWbfjlUBVMa5jcGaEPID_U_JXsLBZihw4gpx_DtlJgVSImL2jNLrVNLzXQojoOi2rSezIXHd87-khmXvs6uUr_ldnN9XJhlLPhdQ75PMizWyh9wiukyemWvUeKQck8knsEstlnRBhVbUlHos-qrt6CBP24K5Kf8e_OpGCYUKANSeGS4FBY0dIr1ue3KwkRHfyxW0fnAebQq0fZ0tiVt1QMkKEjYp_dNdnYFFIL-4WKR8Dr9mTgAY1f5zoScPqx8J0okmkfHMHQkb1wwWCgfJnK4v7MKdhkC4O3BX8AzTiLEBgplqOMEEl6kI9yPhD6m8obwTf6MqX78aH5QYm8B7KeKLdZWRsRvfsWNbZoqhA6UUfD32ODOzUA9ItHb6vquCPwWe51ozRk44mEUUMIYf3IgCMpRq969KOCtFE9YCwR61AeK2t1IC3QUafBBXZ1vfrN5nvBoA_FbH-ozwmAPl5v23DfWKQVxR6WKF10KqK7HPXsbEuOaIz7a_wBA2C0StJJ5D6hLUjaxuqttyxruuAh2aEjP37pEx39-WNcmqfgm75bdWkovLw5HjpGsp7cDGRuVmapEDDT0g5abaRp28EcYMnV2wXRL8QpiD2Uad9bs8dYuTy3U8lZqP-A_UDHKkbJQTeX0KHBV7_7B8_MfCWnbPXq3ItW7leuKzObxNnaMmmSRxDjYKRWyeNevca3Afg6gfPcWthDXrGkgRrWXUe9GWUatMB-VXwhiROwTBAYxq2hcmcaRuKzMdO7no11Mymq4tMPhUznIDdW1jauqm1A-1cPmoB3FcBoxINg6rUp_yXehkaNyz9zzlRhvEo6ms9vFRIVHWv6GYqCvC2PF0utOmjujDs_6YRJwo6QZIXYVKsu8qN3ZZFbVluE3uk0sNigNQTbXmdSNTR9O6NE0HjOFV4AF07k1GsyUsGyx8EZa5Gy7MDQhPJwZslTSlgVqZzGy0)
+
+---
 
 ## Diagrama de componentes
 
 ![diagramaComponentes](https://github.com/user-attachments/assets/95794632-7fcb-45fe-a1f0-455eea02df86)
-)
+
+---
 
 ## Especificação de Táticas e Padrões de Projeto e Arquitetura
 

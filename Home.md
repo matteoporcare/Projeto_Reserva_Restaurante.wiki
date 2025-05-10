@@ -230,3 +230,62 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 ![image](https://uml.planttext.com/plantuml/png/dLD1ReD03BmZyGSVKobyW4ELAkaXbnwQVi1TJ6jfsQLcGVrF3vNw3JvMar8215IfDsDxPZpsigi2IgWB6qTeWXVOMoONA8xYgDGA6oxH1JXgJd8qTDUWPJJef_KXlVSkYBUMPALXcdwaqbUimknNEtJ4Mh0VAd2m10V65y428ICuqLlTVZd324al8tDKxmgIsmKdAUXNLQ4yaSKXkxc9e-lUZg4dIu7U-PclKN_AbKBap2l91UPym2qONoWETHchuWkBra5SewRNsROWbtqS3qg-G3DXJy78VobdH5sKZQdclKjl88KARJD63P72bn2GJ6NnDpnrH3ztMN4zUYmfg57EsU23RqPddPZTmdYOLTgbqsj7pbAWtEl9_A4ljP_jXz-eGgYhC-EEN7R-ARy1)
 
 ![image](https://uml.planttext.com/plantuml/png/VL9BJWCn3DsFD7VmSf3e1MQ1oa-m0Q6M2vYCWKYPP72I2d4ahi75SDBfT59Qf2mI-_czPpjB7v13x4rTeGgEOKKIYOmsK5tLrI1PhVGWRtWcWm_aqPVX5BfsDh0pXlXlheoiQ71UYv9sssHT1HqCmOt6DyOUeIDOqqVy-RPA8opWZfZIbGNY1sVrYpQwGu796VtKrSmtB2xsNbkuLEGzyewc9nkoj6_Ewch2fQ8PHmktdoB4Kpw1_rK94Ot-GZumsTZO4sV1StXtZDBueMuvmHRMpiYuP34xKeNk14zPkYDhuIfwXPpkJuuVS-cCOImyfftUjrQb27PvFQSafexljsx6nZTacjBVThJ5sgL7D1jfq0HYL8vyC_ew0C9YhpTXSwq_xcss4acyQkxBCSh-GlHvcKkoNVxvlm00)
+
+Especificação de Táticas e Padrões de Projeto e Arquitetura
+
+Padrões Arquiteturais
+Arquitetura em Camadas (Layered Architecture)
+O sistema será estruturado com a arquitetura em camadas, promovendo separação de responsabilidades e maior coesão interna. As principais camadas são:
+
+Camada de Apresentação: Interface gráfica para clientes, restaurantes e administradores, oferecendo funcionalidades como reservas e gerenciamento de mesas.
+
+Camada de Aplicação: Contém as regras de negócio relacionadas a reservas, disponibilidade de mesas, notificações e gerenciamento de perfis de usuários.
+
+Camada de Persistência: Intermedia o acesso ao banco de dados, encapsulando a lógica de armazenamento e recuperação de informações.
+
+Camada de Banco de Dados: Responsável pelo armazenamento persistente de informações como dados de clientes, restaurantes, reservas.
+
+Padrões de Projeto
+
+MVC (Model-View-Controller)
+Utilizado na construção do frontend, separando os dados (Model), a visualização (View) e a lógica de controle (Controller), facilitando a manutenção e evolução da interface do usuário.
+
+Observer
+Adotado para o sistema de notificações de reserva. Quando uma reserva é confirmada, o restaurante e o cliente são notificados automaticamente, permitindo comunicação assíncrona e desacoplada.
+
+Strategy
+Aplicado na lógica de alocação de mesas, permitindo a escolha e modificação dinâmica de estratégias (ex.: prioridade por número de pessoas, preferência por janela, mesas próximas etc.).
+
+Singleton
+Utilizado para componentes que devem ter apenas uma instância ao longo do sistema, como o serviço de autenticação e o sistema de gerenciamento de notificações.
+
+Repository
+Abstrai a camada de persistência de dados, fornecendo uma interface coesa para o acesso aos dados do sistema e facilitando a substituição ou simulação do banco de dados em testes.
+
+Táticas de Qualidade
+
+Usabilidade
+
+Interfaces intuitivas com navegação simplificada e feedback visual consistente.
+Exibição clara do status das reservas e histórico de uso para clientes e restaurantes.
+
+Escalabilidade
+
+Backend modularizado e preparado para escalabilidade horizontal.
+Comunicação entre cliente e servidor via APIs RESTful ou GraphQL.
+
+Desempenho
+
+Uso de cache para reservas frequentes e dados de usuários.
+Consultas otimizadas e indexação no banco de dados para acesso rápido.
+
+Segurança
+
+Autenticação com tokens JWT e controle de acesso por perfil.
+Criptografia de dados sensíveis e validação de entrada para evitar ataques.
+
+Manutenibilidade
+
+Código modular, bem documentado e com versionamento.
+Adoção de testes automatizados e princípios SOLID para facilitar refatorações.
+

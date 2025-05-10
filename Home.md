@@ -232,58 +232,57 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 
 ## Especificação de Táticas e Padrões de Projeto e Arquitetura
 
-Padrões Arquiteturais
-Arquitetura em Camadas (Layered Architecture)
-O sistema será estruturado com a arquitetura em camadas, promovendo separação de responsabilidades e maior coesão interna. As principais camadas são:
+### Padrões Arquiteturais
+**Arquitetura em Camadas (Layered Architecture)**: O sistema será estruturado com a arquitetura em camadas, promovendo separação de responsabilidades e maior coesão interna. As principais camadas são:
 
-Camada de Apresentação: Interface gráfica para clientes, restaurantes e administradores, oferecendo funcionalidades como reservas e gerenciamento de mesas.
+**Camada de Apresentação**: Interface gráfica para clientes, restaurantes e administradores, oferecendo funcionalidades como reservas e gerenciamento de mesas.
 
-Camada de Aplicação: Contém as regras de negócio relacionadas a reservas, disponibilidade de mesas, notificações e gerenciamento de perfis de usuários.
+**Camada de Aplicação**: Contém as regras de negócio relacionadas a reservas, disponibilidade de mesas, notificações e gerenciamento de perfis de usuários.
 
-Camada de Persistência: Intermedia o acesso ao banco de dados, encapsulando a lógica de armazenamento e recuperação de informações.
+**Camada de Persistência**: Intermedia o acesso ao banco de dados, encapsulando a lógica de armazenamento e recuperação de informações.
 
-Camada de Banco de Dados: Responsável pelo armazenamento persistente de informações como dados de clientes, restaurantes, reservas.
+**Camada de Banco de Dados**: Responsável pelo armazenamento persistente de informações como dados de clientes, restaurantes, reservas.
 
-Padrões de Projeto
+### Padrões de Projeto
 
-MVC (Model-View-Controller)
+**MVC (Model-View-Controller)**
 Utilizado na construção do frontend, separando os dados (Model), a visualização (View) e a lógica de controle (Controller), facilitando a manutenção e evolução da interface do usuário.
 
-Observer
+**Observer**
 Adotado para o sistema de notificações de reserva. Quando uma reserva é confirmada, o restaurante e o cliente são notificados automaticamente, permitindo comunicação assíncrona e desacoplada.
 
-Strategy
+**Strategy**
 Aplicado na lógica de alocação de mesas, permitindo a escolha e modificação dinâmica de estratégias (ex.: prioridade por número de pessoas, preferência por janela, mesas próximas etc.).
 
-Singleton
+**Singleton**
 Utilizado para componentes que devem ter apenas uma instância ao longo do sistema, como o serviço de autenticação e o sistema de gerenciamento de notificações.
 
-Repository
+**Repository**
 Abstrai a camada de persistência de dados, fornecendo uma interface coesa para o acesso aos dados do sistema e facilitando a substituição ou simulação do banco de dados em testes.
 
-Táticas de Qualidade
+### Táticas de Qualidade
 
-Usabilidade
+**Usabilidade**
 
 Interfaces intuitivas com navegação simplificada e feedback visual consistente.
 Exibição clara do status das reservas e histórico de uso para clientes e restaurantes.
 
-Escalabilidade
+**Escalabilidade**
 
 Backend modularizado e preparado para escalabilidade horizontal.
 Comunicação entre cliente e servidor via APIs RESTful ou GraphQL.
 
-Desempenho
+**Desempenho**
 
 Uso de cache para reservas frequentes e dados de usuários.
 Consultas otimizadas e indexação no banco de dados para acesso rápido.
 
-Segurança
+**Segurança**
 
 Autenticação com tokens JWT e controle de acesso por perfil.
 Criptografia de dados sensíveis e validação de entrada para evitar ataques.
 
-Manutenibilidade
+**Manutenibilidade**
 
 Código modular, bem documentado e com versionamento.
 Adoção de testes automatizados e princípios SOLID para facilitar refatorações.

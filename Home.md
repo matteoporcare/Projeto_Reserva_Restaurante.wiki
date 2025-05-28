@@ -84,56 +84,66 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 |----------------------|---------------------------------|
 | Ator                 | Cliente                         |
 | Pré-condição         | Usuário autenticado e com reserva concluída |
-| Fluxo básico         | 1. Cliente acessa reserva finalizada           |
-|                      | 2. Seleciona a opção de avaliação              |
-|                      | 3. Envia nota e comentário                     |
-|                      | 4. O sistema registra a avaliação             |
-| Fluxo alternativo 1  | Reserva não encontrada ou ainda não concluída – sistema exibe erro |
+| Fluxo básico         | 1. Cliente busca por reservas anteriores          |
+|                      | 2. O Cliente escolhe um dos restaurantes listados             |
+|                      | 3. O cliente preenche avaliação e a confirma              |
+|                      | 4. O sistema cria a avaliação     |
+| Fluxo alternativo 1  | 1. Usuário sem reservas feitas                |
 | Pós-condição         | Avaliação armazenada e disponível para visualização                |
 
 | Caso de Uso          | Realizar Reserva de Mesa        |
 |----------------------|---------------------------------|
 | Ator                 | Cliente                         |
 | Pré-condição         | Usuário autenticado             |
-| Fluxo básico         | 1. Cliente escolhe restaurante e data/horário   |
-|                      | 2. Visualiza mesas disponíveis                  |
-|                      | 3. Seleciona uma mesa                         |
-|                      | 4. O sistema reserva a mesa e confirma         |
-| Fluxo alternativo 1  | Não há mesas disponíveis – sistema exibe mensagem |
+| Fluxo básico         | 1. O Cliente pesquisa por restaurante   |
+|                      | 2. O Cliente escolhe um dos restaurantes listados                  |
+|                      | 3. O Cliente preenche preferências de reserva com a data e o horário     |
+|                      | 4. O sistema lista mesas de acordo com o filtro         |
+|                      | 5. O cliente seleciona mesa e confirma reserva         |
+|                      | 6. O sistema cria a reserva         |
+| Fluxo Alternativo 1  | 1. Não há mesas disponíveis   |
 | Pós-condição         | Reserva registrada no sistema   |
 
 | Caso de Uso          | Gerenciar Disponibilidade de Mesas |
 |----------------------|------------------------------------|
 | Ator                 | Restaurante                        |
 | Pré-condição         | Restaurante autenticado            |
-| Fluxo básico         | 1. Restaurante acessa o painel de disponibilidade de mesas |
-|                      | 2. Seleciona dia/horário a ser configurado     |
-|                      | 3. Adiciona ou remove mesas disponíveis        |
-|                      | 4. O sistema atualiza o mapa de disponibilidade|
-| Fluxo alternativo 1  | Dados inválidos ou conflito de horários – sistema exibe mensagem de erro |
-| Pós-condição         | Disponibilidade atualizada no sistema          |
+| Fluxo básico         | 1. Restaurante acessa o painel de gerenciamento |
+|                      | 2. Seleciona dia e horário a ser configurado     |
+|                      | 3. O restaurante escolhe uma das mesas listadas        |
+|                      | 4. O restaurante altera o status de determinada mesa        |
+|                      | 5. O sistema atualiza status da mesas        |
+| Pós-condição         | Status da mesa atualizado no sistema          |
 
 | Caso de Uso          | Gerenciar Unidade do Restaurante  |
 |----------------------|-----------------------------------|
 | Ator                 | Restaurante                       |
 | Pré-condição         | Restaurante autenticado           |
-| Fluxo básico         | 1. Restaurante acessa o menu de unidades            |
-|                      | 2. Edita informações da unidade (endereço, nome, status) |
-|                      | 3. Salva alterações                            |
-|                      | 4. O sistema atualiza as informações no banco de dados |
-| Fluxo alternativo 1  | Dados inválidos ou unidade inexistente – sistema exibe mensagem de erro |
+| Fluxo básico         | 1. O restaurante acessa o menu de gerenciamento            |
+|                      | 2. O restaurante edita informações da unidade (nome, endereço, horário de funcionamento, telefone, status) |
+|                      | 3. O restaurante confirma alterações      |
+|                      | 4. O sistema atualiza as informações do restaurante    |
 | Pós-condição         | Unidade atualizada com sucesso    |
 
 | Caso de Uso          | Gerenciar Plataforma             |
 |----------------------|----------------------------------|
 | Ator                 | Administrador (ADM)              |
 | Pré-condição         | Administrador autenticado        |
-| Fluxo básico         | 1. ADM acessa o painel de administração         |
-|                      | 2. Visualiza lista de usuários e restaurantes   |
-|                      | 3. Ativa, desativa, edita ou exclui contas      |
-|                      | 4. Visualiza relatórios de reservas e avaliações|
-| Fluxo alternativo 1  | Falha de conexão ou permissão negada – sistema exibe mensagem de erro |
-| Pós-condição         | Plataforma gerenciada com alterações persistidas|
+| Fluxo básico         | 1. O administrador acessa o painel de administração         |
+|                      | 2. O administrador seleciona uma das opções listadas para editar   |
+| Fluxo alternativo 1  | 1. O administrador decide editar restaurante |
+|                      | 2. O administrador seleciona um dos restaurantes listados   |
+|                      | 3. O administrador preenche as informações a serem atualizadas e as confirma|
+|                      | 4. O sistema atualiza a unidade alterada  |
+| Fluxo alternativo 2  | 1. O administrador decide editar usuário |
+|                      | 2. O administrador seleciona um dos usuários listados   |
+|                      | 3. O administrador altera status do usuário e confirma  |
+|                      | 4. O sistema atualiza o status do usuário do software  |
+| Fluxo alternativo 3  | 1. O administrador decide editar avaliação|
+|                      | 2. O administrador seleciona uma das avaliações listadas   |
+|                      | 3. O administrador altera o status da avaliação e confirma  |
+|                      | 4. O sistema atualiza o status da avaliação realizada  |
+| Pós-condição         | Alterações feitas com sucesso  |
 
 ---
 

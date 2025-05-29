@@ -305,3 +305,4 @@ Criptografia de dados sensíveis e validação de entrada para evitar ataques.
 Código modular, bem documentado e com versionamento.
 Adoção de testes automatizados e princípios SOLID para facilitar refatorações.
 
+## Diagrama de Testes

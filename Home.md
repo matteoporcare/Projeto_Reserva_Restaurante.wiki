@@ -306,3 +306,21 @@ Código modular, bem documentado e com versionamento.
 Adoção de testes automatizados e princípios SOLID para facilitar refatorações.
 
 ## Diagrama de Testes
+
+| **Seção**             | **Conteúdo** |
+|-----------------------|--------------|
+| **Resumo** | O sistema **Sis** solicita que o componente `SessaoUsuario` identifique o cliente por identificação e senha, fornecendo autorização e prosseguindo com `ColeçãoRestaurante`, que apresenta os restaurantes. O cliente preenche preferências no `preencherPreferencias` (data, hora, tipo, etc.). O sistema verifica disponibilidade e, após confirmação, usa `confirmarReserva` para registrar `idMesa`, data e hora conforme as regras de reserva. |
+| **Escopo** | Componente **fazer reserva** |
+| **Ator Principal** | Cliente |
+| **Interessados** | **Sistema Sis**: permitir que clientes façam reservas conforme critérios definidos<br>**Cliente**: efetuar reserva de mesa<br>**Componente de Reserva**: registrar preferências, verificar disponibilidade e confirmar reserva |
+| **Invariante** | As informações de disponibilidade de mesas e dados dos restaurantes estão atualizadas e acessíveis |
+| **Pré-condição** | O cliente está autenticado |
+| **Acionamento** | A reserva começa quando o cliente acessa a funcionalidade de reserva e insere suas preferências |
+| **Fluxo Principal** | 1. Sistema apresenta restaurantes disponíveis<br>2. Cliente seleciona o restaurante<br>3. Sistema redireciona para preferências<br>4. Cliente insere data, hora, número de pessoas, tipo e localização<br>5. Sistema verifica disponibilidade<br>6. Sistema mostra opções e pede confirmação<br>7. Cliente confirma<br>8. Sistema registra `idMesa`, data e hora, e confirma |
+| **Fluxo Alternativo** | **E1 - Preferências inválidas**:<br>- Sistema informa ausência de disponibilidade<br>- Cliente pode modificar dados e voltar ao passo 4<br>**E2 - Cliente desiste**:<br>- Sistema cancela processo e retorna à tela inicial |
+| **Pós-condição** | Sistema **Sis** recebe confirmação da reserva |
+| **Garantia mínima** | Reserva registrada ou operação cancelada sem alteração |
+| **Requisitos** | - Dados armazenados com segurança<br>- Dados temporários descartados após uso<br>- Verificação de conflitos na confirmação<br>- Cliente pode alterar preferências antes da confirmação<br>- Mensagens claras de sucesso ou falha |
+| **Regras de Negócio** | - Reserva somente se houver disponibilidade<br>- Apenas uma reserva por horário/restaurante por cliente<br>- Preferências devem respeitar limites definidos |
+
+

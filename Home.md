@@ -320,4 +320,7 @@ Adoção de testes automatizados e princípios SOLID para facilitar refatoraçõ
 | **Requisitos** | - Dados armazenados com segurança<br>- Dados temporários descartados após uso<br>- Verificação de conflitos na confirmação<br>- Cliente pode alterar preferências antes da confirmação<br>- Mensagens claras de sucesso ou falha |
 | **Regras de Negócio** | - Reserva somente se houver disponibilidade<br>- Apenas uma reserva por horário/restaurante por cliente<br>- Preferências devem respeitar limites definidos |
 
+## Diagrama de Pacotes
+
+![image](https://uml.planttext.com/plantuml/png/TPAnJiCm48RtI7c7KnUsFW9g52I4H1SA4s8uETVAmh7BsIa3uc6O4AmyWbyCswHfIDnCaR_VTx__kvLroAvhLLcKnHx5C-u85XM_TDAHwnZXrl_ifC05l4K9m22wqOvuYu90c1OURES_M9gaW_0z3hnMaiB_q_IyQbgffNMCZU4PlQDWBHZ8tToOhNj5_WFl4r-rqOwDefEJexmdYePkeoPpk2QByzFgW4gYG3D78GCC4MJR41-cnQR6rwOXDGemaq3VOL9tR3XRUHDKqdyQ2_V-IsWfZFtN9XPX6AuFhsJ8UAYnmJYqBBmc9Yt2pR6F2xYYFUd6VqTa8Mm3Xwt1DbQAWhExj5nUZWQQfAVn9jY7bj0nm0HoRowBv6WLlAIL_mK0)
 

@@ -88,7 +88,6 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 |                      | 2. O Cliente escolhe um dos restaurantes listados             |
 |                      | 3. O cliente preenche avaliação e a confirma              |
 |                      | 4. O sistema cria a avaliação     |
-| Fluxo alternativo 1  | 1. Usuário sem reservas feitas                |
 | Pós-condição         | Avaliação armazenada e disponível para visualização                |
 
 | Caso de Uso          | Realizar Reserva de Mesa        |
@@ -101,7 +100,6 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 |                      | 4. O sistema lista mesas de acordo com o filtro         |
 |                      | 5. O cliente seleciona mesa e confirma reserva         |
 |                      | 6. O sistema cria a reserva         |
-| Fluxo Alternativo 1  | 1. Não há mesas disponíveis   |
 | Pós-condição         | Reserva registrada no sistema   |
 
 | Caso de Uso          | Gerenciar Disponibilidade de Mesas |
@@ -219,20 +217,21 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 
 ## Modelos de Interação
 
-### Diagrama de Sequência: Realiza Reserva Mesa
-![image](https://uml.planttext.com/plantuml/png/TPB1JiCm38RlbVeErav5WXVO0MtgE2AXZHSmZM6MqgGuteHuUjmsj6ChfwRnvp-__sIJ54LFhIyBPVK4EyOFmHR14HpeyqIXOOGzeUTlb3qbaZC-KyAoA0jiD0hKdYaebKLdKjnmXq5XzKeUB_0LO89-xmhBI1s3IlIUP03dtsLyWFBwXkXYOlF5yIyyRVVEisTuU1nCmHgs3QM4Sc6xkYkBeMZGBx-6foz-usjiIV15oC8xakpGnRIaEGrfz25w6q6dY2lNTutICsTTkMujjV0j_X-yTIOV0ygE5FsHKjNQhTo3GyN5KwQuUdFep_DH-RlGbISV8xBIEqkB3SOneWq5Dxoq7m00)
+### Diagrama de Sequência: Realizar Reserva Mesa ( Cliente )
+![image](https://github.com/user-attachments/assets/d2409065-2c5c-4655-a21e-0057b8af58d5)
 
-### Diagrama de Sequência: Gerenciar Disponibilidade De Mesas
-![image](https://uml.planttext.com/plantuml/png/ZL9BJiCm4DrRyXsyJ2LwWInG-LIm0Q662mpE09OSEupj2d4ahi756ATfyo4Wf2picVURSJOX0iNKM2cYYHRLjO4NWWPKZQh2j_JrwRI1KjqWOJuH8qBhdNaorjJ0AFxkC42GGWhGqPFQ8Qic0XTHYfRrZJOjtzGZMkYnut8kNNaNoLkBzBCthUomzS6mZ_67fXGZGxK-7snKgIuqXW1qZD-WYnqj52if1Y2pnYAbshxpX7G2PFJVFZ61DHz0i_KKBZL8dUMPUlK477lkF9sVnIflULf-cQEg1l-Ba1GpTZV9P4CiU9c21igN1q_tdT18RvKdcrBMIx5oOUjqBa4DozwzuMaTjuUa_LRsQ8iX-t-ILs3tl0SRaK1x34KVU8azVW_kF1jgfYlaruifTEmDkff_-sy0)
+### Diagrama de Sequência: Avaliar Restaurante ( Cliente )
+![image](https://github.com/user-attachments/assets/f00dad42-b060-44bb-ac25-667d984ad3c9)
 
-### Diagrama de Sequência: Avaliar Restaurante
-![image](https://uml.planttext.com/plantuml/png/dLD1ReD03BmZyGSVKobyW4ELAkaXbnwQVi1TJ6jfsQLcGVrF3vNw3JvMar8215IfDsDxPZpsigi2IgWB6qTeWXVOMoONA8xYgDGA6oxH1JXgJd8qTDUWPJJef_KXlVSkYBUMPALXcdwaqbUimknNEtJ4Mh0VAd2m10V65y428ICuqLlTVZd324al8tDKxmgIsmKdAUXNLQ4yaSKXkxc9e-lUZg4dIu7U-PclKN_AbKBap2l91UPym2qONoWETHchuWkBra5SewRNsROWbtqS3qg-G3DXJy78VobdH5sKZQdclKjl88KARJD63P72bn2GJ6NnDpnrH3ztMN4zUYmfg57EsU23RqPddPZTmdYOLTgbqsj7pbAWtEl9_A4ljP_jXz-eGgYhC-EEN7R-ARy1)
+### Diagrama de Sequência: Gerenciar Disponibilidade De Mesas ( Restaurante )
+![image](https://github.com/user-attachments/assets/ed880535-d21b-4a1f-825f-231c55ca0949)
 
-### Diagrama de Sequência: Gerenciar Unidade do Restaurante
-![image](https://uml.planttext.com/plantuml/png/bLD1JiCm4Bn7oX_sMAJa0nnG4GNKAuK7BCu6LdAyOUrKY2Vn3Jx6fXIQG8hIcptspipEsikOK5FN-3nBd3p1Yl59iK6e23Rqqdsy1yS89ToIKhzKU0XSeHrN0dTazPrYI9Hdw9Be66gDd1stjZj-i3P4QtGqf_HAGbBndlJtbLOYcm6M4KsU3RPGNaogmJaO42FgFNdywNJVwE8ipoQhZ6rCGg_yo7eZsdGUpSbrnGwbhvzherKoxMVI5LOIlmq4QQW02fKvSr90zuKNaCXJBO7cEJnartiDMslnP9bH8mF2dTBK2FfiKuUUtr3NeRPiq0d5MMAdIqNqMzG1jXYiTuoJXUK_GUa1tnZxtt6EhHqPh9DGi_Mkb_imzWzZQGdiljyd)
 
-### Diagrama de Sequência: Gerenciar Plataforma
-![image](https://uml.planttext.com/plantuml/png/dPDHIiGm48RV0xb37hVWNi07sM91V11armkCwLG6qgHEqaKyajVmOawxAstMhgo-XSa_t__pXsnY0avzwxHAb1oQYk25eGLJezdXQ__vuIs1MPixP1oER1uT96W2jw2LLc1JO5FMBNcAYQ4Eh5KdKBBKWK_ctYVa1YoMrKD-Cu5kWqySdCEJtIrs8P8OKDYYHErPfZZOPePcVPFPc6iZXnY1dz3194sqXrMXLQQLtQKWmeZ1IH0fg1AJk1C4jkE-LeiRGbeEB2n7GzEpMHn0P-Jhyvb6pXppMvgJJl2DdYdFy0DNN5Hkwi7H-x6O5K_xbvUBVazG7a4sI9PwW5sPdFQFgh_JpQO7Tl77faJIa4WjXCEhRz3Nur_v0W00)
+### Diagrama de Sequência: Gerenciar Unidade do Restaurante ( Restaurante )
+![image](https://github.com/user-attachments/assets/85d94f4c-0a23-4df1-9f3c-f12dbadbe8b3)
+
+### Diagrama de Sequência: Gerenciar Plataforma ( Administrador )
+![image](https://github.com/user-attachments/assets/f7903c9a-e4b5-4286-871c-2b57fafed5b4)
 
 ---
 

@@ -241,7 +241,7 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 
 ## Diagrama de componentes
 
-![image](https://github.com/user-attachments/assets/6ac01c9a-58de-44d6-aa37-285cea309e64)
+![image](https://github.com/user-attachments/assets/5d974b26-7570-404e-9fd8-91caa84aaaae)
 
 ---
 

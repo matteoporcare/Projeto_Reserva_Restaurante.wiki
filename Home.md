@@ -238,7 +238,7 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 
 ## Diagrama de Classes de Projeto
 
-![image](https://github.com/user-attachments/assets/10cd39d2-b0cf-46c1-b0c5-940ca23b7a9b)
+![image](https://github.com/user-attachments/assets/49ade81b-ad2c-4ec3-ae0c-4ca7ccc22b71)
 
 ---
 

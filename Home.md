@@ -64,7 +64,7 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 
 | Nome da Classe         | Descrição                                                                 |
 |------------------------|-------------------------------------------------------------------------|
-| **Usuário**            | Representa o cliente, responsável por realizar reservas e avaliações, ou o administrador do restaurante responsável por gerenciar mesas e unidades. |
+| **Usuário**            | Representa o cliente, responsável por realizar reservas e avaliações, ou o administrador do restaurante, responsável por gerenciar restaurantes e o status de outros usuários e avaliações. |
 | **Restaurante**        | Representa o restaurante disponível na plataforma para reservas, contendo informações como nome, endereço e categoria. |
 | **Mesa**              | Representa uma mesa dentro de um restaurante, indicando número, capacidade e disponibilidade. |
 | **Reserva**           | Registra uma reserva feita por um usuário em um restaurante, associando uma mesa e um status da reserva. |

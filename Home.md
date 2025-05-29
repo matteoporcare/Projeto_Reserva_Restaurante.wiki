@@ -60,7 +60,7 @@ Esse aprimoramento busca não apenas agilizar o processo, mas também reduzir a 
 
 ## Diagrama de Classes de Domínio  
 
-![image](https://uml.planttext.com/plantuml/png/ZLHDQ-Cm4Bq7yX-4ZmikswifeQPnsKBhX3IxzuazQGMsnkYZBBliVr_9iYFBEBGNOxrvysQUPknxfK5gqpRhrNg5mhJiLOCswe0AvGUml-iLOm-xyl7fy99lStVQ5-MsA8z57ydBX-Av3_oRAUpX3LeKchn6lZ_iVkNRdNilNe-xGpaSWbolK3MW58lAfupN6UD2-qCD6dwGX8njGUEHj-XnrPVDOWC-9D46ZGIXCNFQuy57MrHMxCK-_RaREy_OnSIykr5XiKD1BRe-91Tl7Z62rr3FG1GrIgmeHZKsU2OnuxvRmvBJen4L9p6sDsKu5zRzCrVwpddPU1W-eE5G4Ownt0D0cyYJIrasOrgKD04gwA0Qx8IXSDMHu2VU394JKHCLkDIzScKQfZN8ENIEP_UeZ0T_-fVFnZkfFsHySM3O0czYIA5uXm1Df6UhFXEtlabcxDmGwALDdUoOdwEcUcQR2wMvDjpUtZuivzC26lMrHFYYVms_uMWlKRc9NPhljSTlC_b-S_CjOMcwOSbj4dqK6Kiasd7_WHgIISPjeFVxPdbKcUuQ9pHjYMVa6bX7qfCljIu9lfrHjoEb3BVSi7S3uovDbnkky8GsOLoKcV3OOF1sdHjgHkp5UGJ3VMhakPDKeL8kzzx-BVhVz7y0)
+![image](https://github.com/user-attachments/assets/65d4c35b-af50-4ca6-9d81-f7e6e35679d5)
 
 | Nome da Classe         | Descrição                                                                 |
 |------------------------|-------------------------------------------------------------------------|
